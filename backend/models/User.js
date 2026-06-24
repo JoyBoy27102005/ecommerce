@@ -6,7 +6,9 @@ const userSchema = mongoose.Schema(
     name: { type: String, required: true },
     email: { type: String, required: true, unique: true },
     password: { type: String, required: true },
-    role: { type: String, required: true, default: 'user' }
+    role: { type: String, required: true, default: 'user' },
+    resetOTP: { type: String },
+    resetOTPExpiry: { type: Date },
   },
   { timestamps: true }
 );
