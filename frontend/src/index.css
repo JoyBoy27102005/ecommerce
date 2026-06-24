@@ -1,0 +1,26 @@
+:root {
+  --bg: #f8f9fa;
+  --card: #ffffff;
+  --text: #212529;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.sidebar {
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+.navbar-brand {
+  font-weight: 600;
+}
+
+.table img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+}
